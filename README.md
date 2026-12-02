@@ -1,157 +1,85 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Mithlesh Kumar Das — Software Developer" />
+# ⚔️ Mithlesh | Asta-Inspired Developer
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&text=THE%20ANTI-MAGIC%20DEVELOPER&fontSize=38&fontAlignY=38&color=0:111827,100:1d4ed8&fontColor=ffffff&animation=fadeIn" width="100%" alt="Black Clover inspired header" />
 
-<a href="https://mithi-rho.vercel.app/"><img src="assets/btn-portfolio.svg" height="44" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/mithlesh-das-876973343/"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn" /></a>
-<a href="https://x.com/mithlesh_codes"><img src="assets/btn-x.svg" height="44" alt="X" /></a>
-<a href="mailto:mithleshkumardas527@gmail.com"><img src="assets/btn-email.svg" height="44" alt="Email" /></a>
-<a href="https://github.com/livelyfun"><img src="assets/btn-github.svg" height="44" alt="GitHub" /></a>
+> **“My magic is never giving up — and my grimoire is JavaScript.”**
 
-<br/><br/>
+Software developer from Nepal • Building bold ideas, practical tools, and memorable experiences
 
-<img src="assets/about.svg" width="100%" alt="About me" />
+<a href="https://mithi-rho.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/mithlesh-das-876973343/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
+<a href="https://x.com/mithlesh_codes"><img src="https://img.shields.io/badge/X-Follow-111827?style=for-the-badge&logo=x" alt="X" /></a>
+<a href="mailto:mithleshkumardas527@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-<br/>
+</div>
 
-<img src="assets/stack.svg" width="100%" alt="Tech stack" />
+## 🗡️ Character Sheet
 
-<br/>
+```text
+┌─────────────────────────── MAGIC KNIGHT PROFILE ───────────────────────────┐
+│  Name        Mithlesh Kumar Das                                             │
+│  Class       Anti-Magic Developer                                           │
+│  Grimoire    Five-Leaf Grimoire                                             │
+│  Mission     Turn impossible ideas into useful software                     │
+│  Rank        Always leveling up                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+```
 
-### Featured Projects
+## 🛡️ Attribute Stats
 
-<a href="https://github.com/livelyfun/Release-Guardian"><img src="assets/project-01.svg" width="49%" alt="Release Guardian" /></a>
-<a href="https://github.com/livelyfun/Stockpilot"><img src="assets/project-02.svg" width="49%" alt="Stockpilot" /></a>
-<a href="https://github.com/livelyfun/Melbourne-Property-Management-and-Services-Australia"><img src="assets/project-03.svg" width="49%" alt="MPM Services" /></a>
-<a href="https://github.com/livelyfun/stock-management-system"><img src="assets/project-04.svg" width="49%" alt="Water Factory ERP" /></a>
-<a href="https://github.com/livelyfun/AI-Reel-Studio"><img src="assets/project-05.svg" width="49%" alt="AI Reel Studio" /></a>
-<a href="https://github.com/livelyfun/Track-the-stock-market"><img src="assets/project-06.svg" width="49%" alt="StockMatrix" /></a>
+```text
+JavaScript    ████████████████████  100%
+Python        ███████████████░░░░░   75%
+TypeScript    ██████████████░░░░░░   70%
+C / C++       ████████████░░░░░░░░   60%
+Frontend      ███████████████░░░░░   75%
+Consistency   ████████████████████  MAX
+```
 
-<br/>
+## ⚔️ Current Quest
 
-### GitHub Stats
+- Building AI, automation, and cross-platform applications
+- Exploring Android, desktop, and web ecosystems
+- Improving design, performance, and software reliability
+- Competing with yesterday's version of myself
 
-<img src="https://raw.githubusercontent.com/livelyfun/livelyfun/output/stats.svg" width="49%" alt="GitHub stats" />
-<img src="https://raw.githubusercontent.com/livelyfun/livelyfun/output/languages.svg" width="49%" alt="Top languages" />
-
-<img src="https://raw.githubusercontent.com/livelyfun/livelyfun/output/streak.svg" width="100%" alt="Contribution streak" />
-
-<img src="https://raw.githubusercontent.com/livelyfun/livelyfun/output/trophies.svg" width="100%" alt="Trophies" />
-
-<img src="https://raw.githubusercontent.com/livelyfun/livelyfun/output/github-snake.svg" width="100%" alt="Contribution snake" />
-
-<br/>
-
-<img src="assets/exploring.svg" width="100%" alt="Currently exploring" />
-
-<br/>
-
-<!-- AUTO:START -->
-
-## 📊 GitHub Snapshot
+## 📜 Magic Arsenal
 
 <p>
-  <img src="https://img.shields.io/badge/Public%20Repos-19-111827?style=flat-square" />
-  <img src="https://img.shields.io/badge/Stars-7-111827?style=flat-square" />
-  <img src="https://img.shields.io/badge/Forks-0-111827?style=flat-square" />
-  <img src="https://img.shields.io/badge/Followers-43-111827?style=flat-square" />
+  <img src="https://skillicons.dev/icons?i=js,ts,python,c,cs,cpp,kotlin,html,css,nodejs,react,androidstudio,git,github,vscode&theme=dark" alt="Tech stack" />
 </p>
 
-## 🚀 Recent Projects
+## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+| Project | Mission |
+|---|---|
+| [AI-Reel-Studio](https://github.com/livelyfun/AI-Reel-Studio) | AI-powered short-form video creation |
+| [Release-Guardian](https://github.com/livelyfun/Release-Guardian) | Release verification and monitoring |
+| [Stockpilot](https://github.com/livelyfun/Stockpilot) | Modern stock management platform |
+| [Prism Files](https://github.com/livelyfun/Prism-Files-A-Premium-Android-File-Manager) | Secure Android file manager |
+| [Track the Stock Market](https://github.com/livelyfun/Track-the-stock-market) | Stock analysis and market tracking |
 
-### [AI-Reel-Studio](https://github.com/livelyfun/AI-Reel-Studio)
+## 📊 GitHub Battle Records
 
-An end-to-end AI platform to automatically generate, edit, and export viral short-form videos for Instagram Reels, YouTube Shorts, and TikTok.
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=livelyfun&show_icons=true&theme=dark&hide_border=true&title_color=2563eb&icon_color=2563eb" width="49%" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=livelyfun&layout=compact&theme=dark&hide_border=true&title_color=2563eb" width="49%" alt="Top languages" />
+</p>
 
-**C** · ⭐ 1 · 🍴 0
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=livelyfun&theme=dark&hide_border=true&ring=2563EB&fire=2563EB&currStreakLabel=2563EB" width="100%" alt="GitHub streak" />
+</p>
 
-<sub>Updated 2 days ago</sub>
+<div align="center">
 
-</td>
-<td width="50%" valign="top">
+## 🐂 Squad Invitation
 
-### [Prism-Files-A-Premium-Android-File-Manager](https://github.com/livelyfun/Prism-Files-A-Premium-Android-File-Manager)
+**The next quest is only beginning.**
 
-Prism Files is a modern Android file manager crafted with a harmonious fusion of Skeuomorphism, Neumorphism, and Glassmorphism, powered by an AES-256-GCM Hardware-Backed Encrypted Vault.
+<a href="https://github.com/livelyfun?tab=repositories"><img src="https://img.shields.io/badge/Explore_My_Repositories-111827?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
 
-**Kotlin** · ⭐ 0 · 🍴 0
-
-<sub>Updated 3 days ago</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [mithi](https://github.com/livelyfun/mithi)
-
-practicing git as a begginer 
-
-**JavaScript** · ⭐ 1 · 🍴 0
-
-<sub>Updated 3 days ago</sub>
-
-</td>
-<td width="50%" valign="top">
-
-### [kira-calculator](https://github.com/livelyfun/kira-calculator)
-
-A secure, cross-platform desktop calculator built with Python and PySide6, featuring standard, scientific, programmer, and unit-converter modes with native Linux, Windows, and macOS builds.
-
-**Python** · ⭐ 1 · 🍴 0
-
-<sub>Updated 4 days ago</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [Rishika-Timashina](https://github.com/livelyfun/Rishika-Timashina)
-
-Digital Marketing Strategist
-
-**TypeScript** · ⭐ 0 · 🍴 0
-
-<sub>Updated 9 days ago</sub>
-
-</td>
-<td width="50%" valign="top">
-
-### [Release-Guardian](https://github.com/livelyfun/Release-Guardian)
-
-Self-hosted synthetic monitoring and release verification: HTTP, Playwright, and Lighthouse checks, regression detection, deployment correlation, and incident tracking. Multi-tenant, AGPL-3.0, pre-1.0.
-
-**Python** · ⭐ 0 · 🍴 0
-
-<sub>Updated 9 days ago</sub>
-
-</td>
-</tr>
-</table>
-
-## 💻 Most Used Languages
-
-**TypeScript** · 45.2% &nbsp; **Python** · 16.5% &nbsp; **C** · 10.0% &nbsp; **C#** · 6.7% &nbsp; **CSS** · 6.2% &nbsp; **JavaScript** · 6.0% &nbsp; **Kotlin** · 4.8% &nbsp; **HTML** · 4.6%
-
-## 🔥 Recent Public Activity
-
-- [livelyfun/livelyfun](https://github.com/livelyfun/livelyfun) — 1 commit · 2 days ago
-- [livelyfun/livelyfun](https://github.com/livelyfun/livelyfun) — 1 commit · 2 days ago
-- [livelyfun/livelyfun](https://github.com/livelyfun/livelyfun) — 1 commit · 2 days ago
-- [livelyfun/livelyfun](https://github.com/livelyfun/livelyfun) — 1 commit · 2 days ago
-- [livelyfun/livelyfun](https://github.com/livelyfun/livelyfun) — 1 commit · 2 days ago
-
-<sub>🤖 Generated from public GitHub data. Last sync: 13 Nov 2026, 15:08 (Asia/Kathmandu).</sub>
-
-<!-- AUTO:END -->
-
-<img src="assets/footer.svg" width="100%" alt="Thanks for visiting" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:111827,100:1d4ed8" width="100%" alt="Footer" />
 
 </div>
