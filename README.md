@@ -16,8 +16,9 @@
 
 <br/>
 
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="32"> A little about me
+## 🧑‍💻 A little about me
 
+<!-- Animated illustration: GIF playback starts automatically and has no player controls. -->
 <img align="right" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="360" alt="Illustrated developer workspace" />
 
 I turn complex problems into **fast, secure, and approachable products**.
@@ -26,7 +27,6 @@ My work spans AI automation, desktop software, Android applications, web platfor
 
 - 🔭 Building practical tools for AI, desktop, mobile, and the web
 - 🧠 Exploring computer vision, automation, systems design, and open-source
-- 🌱 Improving architecture and writing cleaner, maintainable code
 - 🤝 Open to collaborations on bold software ideas
 - 🎯 Focused on useful products with thoughtful design
 
