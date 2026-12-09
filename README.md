@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=Mithlesh%20Kumar%20Das&fontSize=48&fontAlignY=38&color=0:0f172a,100:7c3aed&fontColor=ffffff&animation=twinkling" width="100%" alt="Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=Mithlesh%20Kumar%20Das&fontSize=48&fontAlignY=38&color=0:0f172a,100:7c3aed&fontColor=ffffff&animation=twinkling" width="100%" alt="Mithlesh Kumar Das" />
 
 # Hi, I'm Mithlesh 👋
 
@@ -41,17 +41,19 @@ I build practical digital products across the web, desktop, mobile, and AI autom
 | [Stockpilot](https://github.com/livelyfun/Stockpilot) | Inventory and stock-management system with immutable ledger and audit reporting | C#, ASP.NET Core, PostgreSQL |
 | [Smart-File-Organizer-CLI](https://github.com/livelyfun/Smart-File-Organizer-CLI) | Automatically sorts files across categories with a lightweight CLI | Python |
 
-## 📊 GitHub Analytics
+## 📈 GitHub Activity
 
 <p align="center">
-  <a href="https://github.com/livelyfun?tab=followers"><img src="https://img.shields.io/github/followers/livelyfun?style=for-the-badge&logo=github&label=Followers&color=7c3aed&labelColor=111827" alt="GitHub followers" /></a>
-  <a href="https://github.com/livelyfun?tab=repositories"><img src="https://img.shields.io/github/repos/livelyfun?style=for-the-badge&logo=github&label=Public%20repositories&color=7c3aed&labelColor=111827" alt="Public repositories" /></a>
-  <a href="https://gist.github.com/livelyfun"><img src="https://img.shields.io/github/gists/livelyfun?style=for-the-badge&logo=github&label=Public%20gists&color=7c3aed&labelColor=111827" alt="Public gists" /></a>
+  <a href="https://github.com/livelyfun?tab=followers"><img src="https://img.shields.io/github/followers/livelyfun?label=Followers&style=flat-square&color=7c3aed&labelColor=111827" alt="GitHub followers" /></a>
+  <a href="https://github.com/livelyfun?tab=repositories"><img src="https://img.shields.io/github/repos/livelyfun?label=Public%20repositories&style=flat-square&color=7c3aed&labelColor=111827" alt="Public repositories" /></a>
+  <a href="https://github.com/livelyfun?tab=stars"><img src="https://img.shields.io/github/stars/livelyfun?affiliations=OWNER&label=Stars&style=flat-square&color=7c3aed&labelColor=111827" alt="Stars on owned repositories" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/livelyfun"><img src="https://ghchart.rshah.org/7c3aed/livelyfun" alt="livelyfun's GitHub contribution chart" /></a>
+  <a href="https://github.com/livelyfun"><img src="https://ghchart.rshah.org/7c3aed/livelyfun" alt="Contribution activity over the past year" width="100%" /></a>
 </p>
+
+<p align="center"><sub>A simple snapshot of my public GitHub activity. Updated automatically by GitHub and Shields.io.</sub></p>
 
 ## 🌐 Explore
 
