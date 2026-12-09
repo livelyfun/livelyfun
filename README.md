@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=Mithlesh%20Kumar%20Das&fontSize=48&fontAlignY=38&color=0:0f172a,100:7c3aed&fontColor=ffffff&animation=twinkling" width="100%" alt="Mithlesh Kumar Das" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=Mithlesh%20Kumar%20Das&fontSize=48&fontAlignY=38&color=0:0f172a,100:7c3aed&fontColor=ffffff&animation=twinkling" width="100%" alt="Header" />
 
 # Hi, I'm Mithlesh 👋
 
@@ -44,16 +44,13 @@ I build practical digital products across the web, desktop, mobile, and AI autom
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=livelyfun&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="49%" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=livelyfun&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" width="49%" alt="Top languages" />
+  <a href="https://github.com/livelyfun?tab=followers"><img src="https://img.shields.io/github/followers/livelyfun?style=for-the-badge&logo=github&label=Followers&color=7c3aed&labelColor=111827" alt="GitHub followers" /></a>
+  <a href="https://github.com/livelyfun?tab=repositories"><img src="https://img.shields.io/github/repos/livelyfun?style=for-the-badge&logo=github&label=Public%20repositories&color=7c3aed&labelColor=111827" alt="Public repositories" /></a>
+  <a href="https://gist.github.com/livelyfun"><img src="https://img.shields.io/github/gists/livelyfun?style=for-the-badge&logo=github&label=Public%20gists&color=7c3aed&labelColor=111827" alt="Public gists" /></a>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=livelyfun&theme=tokyonight&hide_border=true&mode=daily" width="100%" alt="GitHub contribution streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=livelyfun&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub activity graph" />
+  <a href="https://github.com/livelyfun"><img src="https://ghchart.rshah.org/7c3aed/livelyfun" alt="livelyfun's GitHub contribution chart" /></a>
 </p>
 
 ## 🌐 Explore
