@@ -93,15 +93,26 @@ My work spans AI automation, desktop software, Android applications, web platfor
   </tr>
 </table>
 
-## 📊 GitHub pulse
+## 🔭 Activity console
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=livelyfun&show_icons=true&hide_border=true&bg_color=07111f&title_color=a78bfa&text_color=cbd5e1&icon_color=8b5cf6&ring_color=8b5cf6" alt="GitHub statistics" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=livelyfun&layout=compact&hide_border=true&bg_color=07111f&title_color=a78bfa&text_color=cbd5e1" alt="Top languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=livelyfun&theme=github_dark" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=livelyfun&theme=github" alt="GitHub activity overview" />
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/livelyfun"><img src="https://ghchart.rshah.org/8b5cf6/livelyfun" alt="Contribution chart" width="92%" /></a>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=livelyfun&hide_border=true&background=07111F&ring=A78BFA&fire=8B5CF6&currStreakLabel=CBD5E1&sideLabels=CBD5E1&dates=94A3B8&sideNums=FFFFFF&currStreakNum=FFFFFF&stroke=253047" alt="GitHub contribution streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=livelyfun&theme=github_dark" alt="Repositories per language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=livelyfun&theme=github_dark" alt="Commits by language" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=livelyfun&bg_color=07111f&color=cbd5e1&line=8b5cf6&point=a78bfa&area=true&hide_border=true&custom_title=Contribution%20Timeline" alt="Contribution activity graph" width="94%" />
 </p>
 
 ## 🧭 Current direction
