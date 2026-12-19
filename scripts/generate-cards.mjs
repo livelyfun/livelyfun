@@ -39,7 +39,11 @@ function gh(args) {
 }
 
 const esc = (v) =>
-  String(v).replaceAll("&", "&").replaceAll("<", "<").replaceAll(">", ">").replaceAll('"', """);
+  String(v)
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;");
 
 const DEFS = `<defs>
 <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFF5EB"/><stop offset="100%" stop-color="#FFE4C9"/></linearGradient>

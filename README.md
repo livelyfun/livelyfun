@@ -93,6 +93,117 @@ My work spans AI automation, desktop software, Android applications, web platfor
   </tr>
 </table>
 
+<!-- AUTO:START -->
+
+<div align="center">
+
+### 📊 GitHub Snapshot
+
+<p>
+<img src="https://img.shields.io/badge/Repos-24-FFE8D6?style=for-the-badge&labelColor=FFE8D6&color=FFE8D6" alt="Repos" />
+<img src="https://img.shields.io/badge/Stars-8-FFF3E0?style=for-the-badge&labelColor=FFF3E0&color=FFF3E0" alt="Stars" />
+<img src="https://img.shields.io/badge/Forks-0-E8F5E9?style=for-the-badge&labelColor=E8F5E9&color=E8F5E9" alt="Forks" />
+<img src="https://img.shields.io/badge/Followers-59-FCE4EC?style=for-the-badge&labelColor=FCE4EC&color=FCE4EC" alt="Followers" />
+</p>
+
+</div>
+
+### 🚀 Recent Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [dami-korean-kitchen-sushi](https://github.com/livelyfun/dami-korean-kitchen-sushi)
+
+A project built while learning, experimenting, and shipping.
+
+<sub><b>TypeScript</b> · ⭐ 0 · Updated today</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### [Release-Guardian](https://github.com/livelyfun/Release-Guardian)
+
+Self-hosted synthetic monitoring and release verification: HTTP, Playwright, and Lighthouse checks, regress…
+
+<sub><b>Python</b> · ⭐ 0 · Updated 3 days ago</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Serise-Chiya-Udhyog](https://github.com/livelyfun/Serise-Chiya-Udhyog)
+
+A project built while learning, experimenting, and shipping.
+
+<sub><b>Mixed</b> · ⭐ 0 · Updated 4 days ago</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### [Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech)
+
+A project built while learning, experimenting, and shipping.
+
+<sub><b>TypeScript</b> · ⭐ 0 · Updated 6 days ago</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [mithi](https://github.com/livelyfun/mithi)
+
+practicing git as a begginer
+
+<sub><b>TypeScript</b> · ⭐ 1 · Updated 7 days ago</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### [Kids-Berry-Kindergarden](https://github.com/livelyfun/Kids-Berry-Kindergarden)
+
+A project built while learning, experimenting, and shipping.
+
+<sub><b>TypeScript</b> · ⭐ 0 · Updated 24 days ago</sub>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+### 💻 Most Used Languages
+
+<p>
+<img src="https://img.shields.io/badge/TypeScript-66.1%25-FFE8D6?style=for-the-badge&labelColor=FFE8D6&color=FFE8D6" alt="TypeScript 66.1%" />
+<img src="https://img.shields.io/badge/Python-29.6%25-E8F5E9?style=for-the-badge&labelColor=E8F5E9&color=E8F5E9" alt="Python 29.6%" />
+<img src="https://img.shields.io/badge/JavaScript-2.7%25-E3F2FD?style=for-the-badge&labelColor=E3F2FD&color=E3F2FD" alt="JavaScript 2.7%" />
+<img src="https://img.shields.io/badge/CSS-1.2%25-FCE4EC?style=for-the-badge&labelColor=FCE4EC&color=FCE4EC" alt="CSS 1.2%" />
+<img src="https://img.shields.io/badge/Shell-0.1%25-FFF3E0?style=for-the-badge&labelColor=FFF3E0&color=FFF3E0" alt="Shell 0.1%" />
+<img src="https://img.shields.io/badge/Makefile-0.1%25-E8EAF6?style=for-the-badge&labelColor=E8EAF6&color=E8EAF6" alt="Makefile 0.1%" />
+<img src="https://img.shields.io/badge/HTML-0.1%25-F3E5F5?style=for-the-badge&labelColor=F3E5F5&color=F3E5F5" alt="HTML 0.1%" />
+<img src="https://img.shields.io/badge/Dockerfile-0.0%25-E0F2F1?style=for-the-badge&labelColor=E0F2F1&color=E0F2F1" alt="Dockerfile 0.0%" />
+</p>
+
+</div>
+
+### 🔥 Recent Public Activity
+
+- [livelyfun/Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech) — 1 commit · 6 days ago
+- [livelyfun/mithi](https://github.com/livelyfun/mithi) — 1 commit · 7 days ago
+- [livelyfun/Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech) — 1 commit · 6 days ago
+- [livelyfun/Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech) — 1 commit · 6 days ago
+- [livelyfun/livelyfun](https://github.com/livelyfun/livelyfun) — 1 commit · 9 days ago
+
+<div align="center">
+<sub>✦ Generated from public GitHub data · Last sync: 19 Dec 2026, 15:14 (Asia/Kathmandu)</sub>
+</div>
+
+<!-- AUTO:END -->
+
 ## 🔭 Activity console
 
 <p align="center">
