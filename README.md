@@ -118,7 +118,7 @@ My work spans AI automation, desktop software, Android applications, web platfor
 
 A project built while learning, experimenting, and shipping.
 
-<sub><b>TypeScript</b> · ⭐ 0 · Updated yesterday</sub>
+<sub><b>TypeScript</b> · ⭐ 0 · Updated 2 days ago</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -127,7 +127,7 @@ A project built while learning, experimenting, and shipping.
 
 Self-hosted synthetic monitoring and release verification: HTTP, Playwright, and Lighthouse checks, regress…
 
-<sub><b>Python</b> · ⭐ 0 · Updated 4 days ago</sub>
+<sub><b>Python</b> · ⭐ 0 · Updated 5 days ago</sub>
 
 </td>
 </tr>
@@ -138,7 +138,7 @@ Self-hosted synthetic monitoring and release verification: HTTP, Playwright, and
 
 A project built while learning, experimenting, and shipping.
 
-<sub><b>Mixed</b> · ⭐ 0 · Updated 5 days ago</sub>
+<sub><b>Mixed</b> · ⭐ 0 · Updated 6 days ago</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -147,7 +147,7 @@ A project built while learning, experimenting, and shipping.
 
 A project built while learning, experimenting, and shipping.
 
-<sub><b>TypeScript</b> · ⭐ 0 · Updated 7 days ago</sub>
+<sub><b>TypeScript</b> · ⭐ 0 · Updated 8 days ago</sub>
 
 </td>
 </tr>
@@ -158,7 +158,7 @@ A project built while learning, experimenting, and shipping.
 
 practicing git as a begginer
 
-<sub><b>TypeScript</b> · ⭐ 1 · Updated 8 days ago</sub>
+<sub><b>TypeScript</b> · ⭐ 1 · Updated 9 days ago</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -167,7 +167,7 @@ practicing git as a begginer
 
 A project built while learning, experimenting, and shipping.
 
-<sub><b>TypeScript</b> · ⭐ 0 · Updated 25 days ago</sub>
+<sub><b>TypeScript</b> · ⭐ 0 · Updated 26 days ago</sub>
 
 </td>
 </tr>
@@ -192,14 +192,14 @@ A project built while learning, experimenting, and shipping.
 
 ### 🔥 Recent Public Activity
 
-- [livelyfun/Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech) — 1 commit · 7 days ago
-- [livelyfun/mithi](https://github.com/livelyfun/mithi) — 1 commit · 8 days ago
-- [livelyfun/Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech) — 1 commit · 7 days ago
-- [livelyfun/Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech) — 1 commit · 7 days ago
-- [livelyfun/livelyfun](https://github.com/livelyfun/livelyfun) — 1 commit · 10 days ago
+- [livelyfun/livelyfun](https://github.com/livelyfun/livelyfun) — 1 commit · yesterday
+- [livelyfun/Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech) — 1 commit · 8 days ago
+- [livelyfun/mithi](https://github.com/livelyfun/mithi) — 1 commit · 9 days ago
+- [livelyfun/Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech) — 1 commit · 8 days ago
+- [livelyfun/Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech) — 1 commit · 8 days ago
 
 <div align="center">
-<sub>✦ Generated from public GitHub data · Last sync: 20 Dec 2026, 04:44 (Asia/Kathmandu)</sub>
+<sub>✦ Generated from public GitHub data · Last sync: 21 Dec 2026, 05:13 (Asia/Kathmandu)</sub>
 </div>
 
 <!-- AUTO:END -->
