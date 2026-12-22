@@ -101,7 +101,7 @@ My work spans AI automation, desktop software, Android applications, web platfor
 
 <p>
 <img src="https://img.shields.io/badge/Repos-24-FFE8D6?style=for-the-badge&labelColor=FFE8D6&color=FFE8D6" alt="Repos" />
-<img src="https://img.shields.io/badge/Stars-8-FFF3E0?style=for-the-badge&labelColor=FFF3E0&color=FFF3E0" alt="Stars" />
+<img src="https://img.shields.io/badge/Stars-9-FFF3E0?style=for-the-badge&labelColor=FFF3E0&color=FFF3E0" alt="Stars" />
 <img src="https://img.shields.io/badge/Forks-0-E8F5E9?style=for-the-badge&labelColor=E8F5E9&color=E8F5E9" alt="Forks" />
 <img src="https://img.shields.io/badge/Followers-60-FCE4EC?style=for-the-badge&labelColor=FCE4EC&color=FCE4EC" alt="Followers" />
 </p>
@@ -118,7 +118,7 @@ My work spans AI automation, desktop software, Android applications, web platfor
 
 A project built while learning, experimenting, and shipping.
 
-<sub><b>TypeScript</b> · ⭐ 0 · Updated 2 days ago</sub>
+<sub><b>TypeScript</b> · ⭐ 0 · Updated 3 days ago</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -127,7 +127,7 @@ A project built while learning, experimenting, and shipping.
 
 Self-hosted synthetic monitoring and release verification: HTTP, Playwright, and Lighthouse checks, regress…
 
-<sub><b>Python</b> · ⭐ 0 · Updated 5 days ago</sub>
+<sub><b>Python</b> · ⭐ 1 · Updated 6 days ago</sub>
 
 </td>
 </tr>
@@ -138,7 +138,7 @@ Self-hosted synthetic monitoring and release verification: HTTP, Playwright, and
 
 A project built while learning, experimenting, and shipping.
 
-<sub><b>Mixed</b> · ⭐ 0 · Updated 6 days ago</sub>
+<sub><b>Mixed</b> · ⭐ 0 · Updated 7 days ago</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -147,7 +147,7 @@ A project built while learning, experimenting, and shipping.
 
 A project built while learning, experimenting, and shipping.
 
-<sub><b>TypeScript</b> · ⭐ 0 · Updated 8 days ago</sub>
+<sub><b>TypeScript</b> · ⭐ 0 · Updated 9 days ago</sub>
 
 </td>
 </tr>
@@ -158,7 +158,7 @@ A project built while learning, experimenting, and shipping.
 
 practicing git as a begginer
 
-<sub><b>TypeScript</b> · ⭐ 1 · Updated 9 days ago</sub>
+<sub><b>TypeScript</b> · ⭐ 1 · Updated 10 days ago</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -167,7 +167,7 @@ practicing git as a begginer
 
 A project built while learning, experimenting, and shipping.
 
-<sub><b>TypeScript</b> · ⭐ 0 · Updated 26 days ago</sub>
+<sub><b>TypeScript</b> · ⭐ 0 · Updated 27 days ago</sub>
 
 </td>
 </tr>
@@ -192,14 +192,14 @@ A project built while learning, experimenting, and shipping.
 
 ### 🔥 Recent Public Activity
 
-- [livelyfun/livelyfun](https://github.com/livelyfun/livelyfun) — 1 commit · yesterday
-- [livelyfun/Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech) — 1 commit · 8 days ago
-- [livelyfun/mithi](https://github.com/livelyfun/mithi) — 1 commit · 9 days ago
-- [livelyfun/Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech) — 1 commit · 8 days ago
-- [livelyfun/Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech) — 1 commit · 8 days ago
+- [livelyfun/livelyfun](https://github.com/livelyfun/livelyfun) — 1 commit · 2 days ago
+- [livelyfun/Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech) — 1 commit · 9 days ago
+- [livelyfun/mithi](https://github.com/livelyfun/mithi) — 1 commit · 10 days ago
+- [livelyfun/Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech) — 1 commit · 9 days ago
+- [livelyfun/Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech) — 1 commit · 9 days ago
 
 <div align="center">
-<sub>✦ Generated from public GitHub data · Last sync: 21 Dec 2026, 05:13 (Asia/Kathmandu)</sub>
+<sub>✦ Generated from public GitHub data · Last sync: 22 Dec 2026, 07:50 (Asia/Kathmandu)</sub>
 </div>
 
 <!-- AUTO:END -->
