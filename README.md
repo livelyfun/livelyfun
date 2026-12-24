@@ -103,7 +103,7 @@ My work spans AI automation, desktop software, Android applications, web platfor
 <img src="https://img.shields.io/badge/Repos-24-FFE8D6?style=for-the-badge&labelColor=FFE8D6&color=FFE8D6" alt="Repos" />
 <img src="https://img.shields.io/badge/Stars-9-FFF3E0?style=for-the-badge&labelColor=FFF3E0&color=FFF3E0" alt="Stars" />
 <img src="https://img.shields.io/badge/Forks-0-E8F5E9?style=for-the-badge&labelColor=E8F5E9&color=E8F5E9" alt="Forks" />
-<img src="https://img.shields.io/badge/Followers-59-FCE4EC?style=for-the-badge&labelColor=FCE4EC&color=FCE4EC" alt="Followers" />
+<img src="https://img.shields.io/badge/Followers-58-FCE4EC?style=for-the-badge&labelColor=FCE4EC&color=FCE4EC" alt="Followers" />
 </p>
 
 </div>
@@ -114,31 +114,31 @@ My work spans AI automation, desktop software, Android applications, web platfor
 <tr>
 <td width="50%" valign="top">
 
-### [Release-Guardian](https://github.com/livelyfun/Release-Guardian)
-
-Self-hosted synthetic monitoring and release verification: HTTP, Playwright, and Lighthouse checks, regress…
-
-<sub><b>Python</b> · ⭐ 1 · Updated today</sub>
-
-</td>
-<td width="50%" valign="top">
-
-### [Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech)
+### [dami-korean-kitchen-sushi](https://github.com/livelyfun/dami-korean-kitchen-sushi)
 
 A project built while learning, experimenting, and shipping.
 
 <sub><b>TypeScript</b> · ⭐ 0 · Updated today</sub>
 
 </td>
+<td width="50%" valign="top">
+
+### [Release-Guardian](https://github.com/livelyfun/Release-Guardian)
+
+Self-hosted synthetic monitoring and release verification: HTTP, Playwright, and Lighthouse checks, regress…
+
+<sub><b>Python</b> · ⭐ 1 · Updated yesterday</sub>
+
+</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [dami-korean-kitchen-sushi](https://github.com/livelyfun/dami-korean-kitchen-sushi)
+### [Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech)
 
 A project built while learning, experimenting, and shipping.
 
-<sub><b>TypeScript</b> · ⭐ 0 · Updated 4 days ago</sub>
+<sub><b>TypeScript</b> · ⭐ 0 · Updated yesterday</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -147,7 +147,7 @@ A project built while learning, experimenting, and shipping.
 
 A project built while learning, experimenting, and shipping.
 
-<sub><b>Mixed</b> · ⭐ 0 · Updated 8 days ago</sub>
+<sub><b>Mixed</b> · ⭐ 0 · Updated 9 days ago</sub>
 
 </td>
 </tr>
@@ -158,7 +158,7 @@ A project built while learning, experimenting, and shipping.
 
 practicing git as a begginer
 
-<sub><b>TypeScript</b> · ⭐ 1 · Updated 11 days ago</sub>
+<sub><b>TypeScript</b> · ⭐ 1 · Updated 12 days ago</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -167,7 +167,7 @@ practicing git as a begginer
 
 A project built while learning, experimenting, and shipping.
 
-<sub><b>TypeScript</b> · ⭐ 0 · Updated 28 days ago</sub>
+<sub><b>TypeScript</b> · ⭐ 0 · Updated 29 days ago</sub>
 
 </td>
 </tr>
@@ -178,9 +178,9 @@ A project built while learning, experimenting, and shipping.
 ### 💻 Most Used Languages
 
 <p>
-<img src="https://img.shields.io/badge/TypeScript-69.6%25-FFE8D6?style=for-the-badge&labelColor=FFE8D6&color=FFE8D6" alt="TypeScript 69.6%" />
-<img src="https://img.shields.io/badge/Python-26.3%25-E8F5E9?style=for-the-badge&labelColor=E8F5E9&color=E8F5E9" alt="Python 26.3%" />
-<img src="https://img.shields.io/badge/JavaScript-2.4%25-E3F2FD?style=for-the-badge&labelColor=E3F2FD&color=E3F2FD" alt="JavaScript 2.4%" />
+<img src="https://img.shields.io/badge/TypeScript-72.8%25-FFE8D6?style=for-the-badge&labelColor=FFE8D6&color=FFE8D6" alt="TypeScript 72.8%" />
+<img src="https://img.shields.io/badge/Python-23.4%25-E8F5E9?style=for-the-badge&labelColor=E8F5E9&color=E8F5E9" alt="Python 23.4%" />
+<img src="https://img.shields.io/badge/JavaScript-2.2%25-E3F2FD?style=for-the-badge&labelColor=E3F2FD&color=E3F2FD" alt="JavaScript 2.2%" />
 <img src="https://img.shields.io/badge/CSS-1.4%25-FCE4EC?style=for-the-badge&labelColor=FCE4EC&color=FCE4EC" alt="CSS 1.4%" />
 <img src="https://img.shields.io/badge/Shell-0.1%25-FFF3E0?style=for-the-badge&labelColor=FFF3E0&color=FFF3E0" alt="Shell 0.1%" />
 <img src="https://img.shields.io/badge/Makefile-0.1%25-E8EAF6?style=for-the-badge&labelColor=E8EAF6&color=E8EAF6" alt="Makefile 0.1%" />
@@ -192,14 +192,14 @@ A project built while learning, experimenting, and shipping.
 
 ### 🔥 Recent Public Activity
 
-- [livelyfun/Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech) — 1 commit · today
-- [livelyfun/Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech) — 1 commit · today
-- [livelyfun/livelyfun](https://github.com/livelyfun/livelyfun) — 1 commit · 3 days ago
-- [livelyfun/Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech) — 1 commit · 10 days ago
-- [livelyfun/mithi](https://github.com/livelyfun/mithi) — 1 commit · 11 days ago
+- [livelyfun/Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech) — 1 commit · yesterday
+- [livelyfun/Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech) — 1 commit · yesterday
+- [livelyfun/livelyfun](https://github.com/livelyfun/livelyfun) — 1 commit · 4 days ago
+- [livelyfun/Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech) — 1 commit · 11 days ago
+- [livelyfun/mithi](https://github.com/livelyfun/mithi) — 1 commit · 12 days ago
 
 <div align="center">
-<sub>✦ Generated from public GitHub data · Last sync: 23 Dec 2026, 06:11 (Asia/Kathmandu)</sub>
+<sub>✦ Generated from public GitHub data · Last sync: 24 Dec 2026, 05:59 (Asia/Kathmandu)</sub>
 </div>
 
 <!-- AUTO:END -->
