@@ -114,7 +114,7 @@ My work spans AI automation, desktop software, Android applications, web platfor
 <tr>
 <td width="50%" valign="top">
 
-### [dami-korean-kitchen-sushi](https://github.com/livelyfun/dami-korean-kitchen-sushi)
+### [Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech)
 
 A project built while learning, experimenting, and shipping.
 
@@ -123,22 +123,22 @@ A project built while learning, experimenting, and shipping.
 </td>
 <td width="50%" valign="top">
 
-### [Release-Guardian](https://github.com/livelyfun/Release-Guardian)
+### [dami-korean-kitchen-sushi](https://github.com/livelyfun/dami-korean-kitchen-sushi)
 
-Self-hosted synthetic monitoring and release verification: HTTP, Playwright, and Lighthouse checks, regress…
+A project built while learning, experimenting, and shipping.
 
-<sub><b>Python</b> · ⭐ 1 · Updated yesterday</sub>
+<sub><b>TypeScript</b> · ⭐ 0 · Updated today</sub>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech)
+### [Release-Guardian](https://github.com/livelyfun/Release-Guardian)
 
-A project built while learning, experimenting, and shipping.
+Self-hosted synthetic monitoring and release verification: HTTP, Playwright, and Lighthouse checks, regress…
 
-<sub><b>TypeScript</b> · ⭐ 0 · Updated yesterday</sub>
+<sub><b>Python</b> · ⭐ 1 · Updated 2 days ago</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -147,7 +147,7 @@ A project built while learning, experimenting, and shipping.
 
 A project built while learning, experimenting, and shipping.
 
-<sub><b>Mixed</b> · ⭐ 0 · Updated 9 days ago</sub>
+<sub><b>Mixed</b> · ⭐ 0 · Updated 10 days ago</sub>
 
 </td>
 </tr>
@@ -158,7 +158,7 @@ A project built while learning, experimenting, and shipping.
 
 practicing git as a begginer
 
-<sub><b>TypeScript</b> · ⭐ 1 · Updated 12 days ago</sub>
+<sub><b>TypeScript</b> · ⭐ 1 · Updated 13 days ago</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -167,7 +167,7 @@ practicing git as a begginer
 
 A project built while learning, experimenting, and shipping.
 
-<sub><b>TypeScript</b> · ⭐ 0 · Updated 29 days ago</sub>
+<sub><b>TypeScript</b> · ⭐ 0 · Updated 1 month ago</sub>
 
 </td>
 </tr>
@@ -178,13 +178,13 @@ A project built while learning, experimenting, and shipping.
 ### 💻 Most Used Languages
 
 <p>
-<img src="https://img.shields.io/badge/TypeScript-72.8%25-FFE8D6?style=for-the-badge&labelColor=FFE8D6&color=FFE8D6" alt="TypeScript 72.8%" />
-<img src="https://img.shields.io/badge/Python-23.4%25-E8F5E9?style=for-the-badge&labelColor=E8F5E9&color=E8F5E9" alt="Python 23.4%" />
-<img src="https://img.shields.io/badge/JavaScript-2.2%25-E3F2FD?style=for-the-badge&labelColor=E3F2FD&color=E3F2FD" alt="JavaScript 2.2%" />
-<img src="https://img.shields.io/badge/CSS-1.4%25-FCE4EC?style=for-the-badge&labelColor=FCE4EC&color=FCE4EC" alt="CSS 1.4%" />
+<img src="https://img.shields.io/badge/TypeScript-74.4%25-FFE8D6?style=for-the-badge&labelColor=FFE8D6&color=FFE8D6" alt="TypeScript 74.4%" />
+<img src="https://img.shields.io/badge/Python-21.8%25-E8F5E9?style=for-the-badge&labelColor=E8F5E9&color=E8F5E9" alt="Python 21.8%" />
+<img src="https://img.shields.io/badge/JavaScript-2.0%25-E3F2FD?style=for-the-badge&labelColor=E3F2FD&color=E3F2FD" alt="JavaScript 2.0%" />
+<img src="https://img.shields.io/badge/CSS-1.5%25-FCE4EC?style=for-the-badge&labelColor=FCE4EC&color=FCE4EC" alt="CSS 1.5%" />
 <img src="https://img.shields.io/badge/Shell-0.1%25-FFF3E0?style=for-the-badge&labelColor=FFF3E0&color=FFF3E0" alt="Shell 0.1%" />
 <img src="https://img.shields.io/badge/Makefile-0.1%25-E8EAF6?style=for-the-badge&labelColor=E8EAF6&color=E8EAF6" alt="Makefile 0.1%" />
-<img src="https://img.shields.io/badge/HTML-0.1%25-F3E5F5?style=for-the-badge&labelColor=F3E5F5&color=F3E5F5" alt="HTML 0.1%" />
+<img src="https://img.shields.io/badge/HTML-0.0%25-F3E5F5?style=for-the-badge&labelColor=F3E5F5&color=F3E5F5" alt="HTML 0.0%" />
 <img src="https://img.shields.io/badge/Dockerfile-0.0%25-E0F2F1?style=for-the-badge&labelColor=E0F2F1&color=E0F2F1" alt="Dockerfile 0.0%" />
 </p>
 
@@ -192,14 +192,14 @@ A project built while learning, experimenting, and shipping.
 
 ### 🔥 Recent Public Activity
 
-- [livelyfun/Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech) — 1 commit · yesterday
-- [livelyfun/Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech) — 1 commit · yesterday
-- [livelyfun/livelyfun](https://github.com/livelyfun/livelyfun) — 1 commit · 4 days ago
-- [livelyfun/Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech) — 1 commit · 11 days ago
-- [livelyfun/mithi](https://github.com/livelyfun/mithi) — 1 commit · 12 days ago
+- [livelyfun/dami-korean-kitchen-sushi](https://github.com/livelyfun/dami-korean-kitchen-sushi) — 1 commit · today
+- [livelyfun/dami-korean-kitchen-sushi](https://github.com/livelyfun/dami-korean-kitchen-sushi) — 1 commit · yesterday
+- [livelyfun/Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech) — 1 commit · 2 days ago
+- [livelyfun/Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech) — 1 commit · 2 days ago
+- [livelyfun/livelyfun](https://github.com/livelyfun/livelyfun) — 1 commit · 5 days ago
 
 <div align="center">
-<sub>✦ Generated from public GitHub data · Last sync: 24 Dec 2026, 05:59 (Asia/Kathmandu)</sub>
+<sub>✦ Generated from public GitHub data · Last sync: 25 Dec 2026, 05:53 (Asia/Kathmandu)</sub>
 </div>
 
 <!-- AUTO:END -->
