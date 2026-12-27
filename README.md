@@ -103,7 +103,7 @@ My work spans AI automation, desktop software, Android applications, web platfor
 <img src="https://img.shields.io/badge/Repos-24-FFE8D6?style=for-the-badge&labelColor=FFE8D6&color=FFE8D6" alt="Repos" />
 <img src="https://img.shields.io/badge/Stars-9-FFF3E0?style=for-the-badge&labelColor=FFF3E0&color=FFF3E0" alt="Stars" />
 <img src="https://img.shields.io/badge/Forks-0-E8F5E9?style=for-the-badge&labelColor=E8F5E9&color=E8F5E9" alt="Forks" />
-<img src="https://img.shields.io/badge/Followers-57-FCE4EC?style=for-the-badge&labelColor=FCE4EC&color=FCE4EC" alt="Followers" />
+<img src="https://img.shields.io/badge/Followers-56-FCE4EC?style=for-the-badge&labelColor=FCE4EC&color=FCE4EC" alt="Followers" />
 </p>
 
 </div>
@@ -118,7 +118,7 @@ My work spans AI automation, desktop software, Android applications, web platfor
 
 A project built while learning, experimenting, and shipping.
 
-<sub><b>TypeScript</b> · ⭐ 0 · Updated 2 days ago</sub>
+<sub><b>TypeScript</b> · ⭐ 0 · Updated 3 days ago</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -127,7 +127,7 @@ A project built while learning, experimenting, and shipping.
 
 A project built while learning, experimenting, and shipping.
 
-<sub><b>TypeScript</b> · ⭐ 0 · Updated 2 days ago</sub>
+<sub><b>TypeScript</b> · ⭐ 0 · Updated 3 days ago</sub>
 
 </td>
 </tr>
@@ -138,7 +138,7 @@ A project built while learning, experimenting, and shipping.
 
 Self-hosted synthetic monitoring and release verification: HTTP, Playwright, and Lighthouse checks, regress…
 
-<sub><b>Python</b> · ⭐ 1 · Updated 4 days ago</sub>
+<sub><b>Python</b> · ⭐ 1 · Updated 5 days ago</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -147,7 +147,7 @@ Self-hosted synthetic monitoring and release verification: HTTP, Playwright, and
 
 A project built while learning, experimenting, and shipping.
 
-<sub><b>Mixed</b> · ⭐ 0 · Updated 12 days ago</sub>
+<sub><b>Mixed</b> · ⭐ 0 · Updated 13 days ago</sub>
 
 </td>
 </tr>
@@ -158,7 +158,7 @@ A project built while learning, experimenting, and shipping.
 
 practicing git as a begginer
 
-<sub><b>TypeScript</b> · ⭐ 1 · Updated 15 days ago</sub>
+<sub><b>TypeScript</b> · ⭐ 1 · Updated 16 days ago</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -192,14 +192,14 @@ A project built while learning, experimenting, and shipping.
 
 ### 🔥 Recent Public Activity
 
-- [livelyfun/Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech) — 1 commit · 2 days ago
-- [livelyfun/Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech) — 1 commit · 2 days ago
-- [livelyfun/dami-korean-kitchen-sushi](https://github.com/livelyfun/dami-korean-kitchen-sushi) — 1 commit · 2 days ago
-- [livelyfun/dami-korean-kitchen-sushi](https://github.com/livelyfun/dami-korean-kitchen-sushi) — 1 commit · 2 days ago
-- [livelyfun/dami-korean-kitchen-sushi](https://github.com/livelyfun/dami-korean-kitchen-sushi) — 1 commit · 2 days ago
+- [livelyfun/Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech) — 1 commit · 3 days ago
+- [livelyfun/Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech) — 1 commit · 3 days ago
+- [livelyfun/dami-korean-kitchen-sushi](https://github.com/livelyfun/dami-korean-kitchen-sushi) — 1 commit · 3 days ago
+- [livelyfun/dami-korean-kitchen-sushi](https://github.com/livelyfun/dami-korean-kitchen-sushi) — 1 commit · 3 days ago
+- [livelyfun/dami-korean-kitchen-sushi](https://github.com/livelyfun/dami-korean-kitchen-sushi) — 1 commit · 3 days ago
 
 <div align="center">
-<sub>✦ Generated from public GitHub data · Last sync: 27 Dec 2026, 05:23 (Asia/Kathmandu)</sub>
+<sub>✦ Generated from public GitHub data · Last sync: 28 Dec 2026, 05:31 (Asia/Kathmandu)</sub>
 </div>
 
 <!-- AUTO:END -->
