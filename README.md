@@ -118,7 +118,7 @@ My work spans AI automation, desktop software, Android applications, web platfor
 
 A project built while learning, experimenting, and shipping.
 
-<sub><b>TypeScript</b> · ⭐ 0 · Updated 3 days ago</sub>
+<sub><b>TypeScript</b> · ⭐ 0 · Updated 4 days ago</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -127,7 +127,7 @@ A project built while learning, experimenting, and shipping.
 
 A project built while learning, experimenting, and shipping.
 
-<sub><b>TypeScript</b> · ⭐ 0 · Updated 3 days ago</sub>
+<sub><b>TypeScript</b> · ⭐ 0 · Updated 4 days ago</sub>
 
 </td>
 </tr>
@@ -138,7 +138,7 @@ A project built while learning, experimenting, and shipping.
 
 Self-hosted synthetic monitoring and release verification: HTTP, Playwright, and Lighthouse checks, regress…
 
-<sub><b>Python</b> · ⭐ 1 · Updated 5 days ago</sub>
+<sub><b>Python</b> · ⭐ 1 · Updated 6 days ago</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -147,7 +147,7 @@ Self-hosted synthetic monitoring and release verification: HTTP, Playwright, and
 
 A project built while learning, experimenting, and shipping.
 
-<sub><b>Mixed</b> · ⭐ 0 · Updated 13 days ago</sub>
+<sub><b>Mixed</b> · ⭐ 0 · Updated 14 days ago</sub>
 
 </td>
 </tr>
@@ -158,7 +158,7 @@ A project built while learning, experimenting, and shipping.
 
 practicing git as a begginer
 
-<sub><b>TypeScript</b> · ⭐ 1 · Updated 16 days ago</sub>
+<sub><b>TypeScript</b> · ⭐ 1 · Updated 17 days ago</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -192,14 +192,14 @@ A project built while learning, experimenting, and shipping.
 
 ### 🔥 Recent Public Activity
 
-- [livelyfun/Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech) — 1 commit · 3 days ago
-- [livelyfun/Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech) — 1 commit · 3 days ago
-- [livelyfun/dami-korean-kitchen-sushi](https://github.com/livelyfun/dami-korean-kitchen-sushi) — 1 commit · 3 days ago
-- [livelyfun/dami-korean-kitchen-sushi](https://github.com/livelyfun/dami-korean-kitchen-sushi) — 1 commit · 3 days ago
-- [livelyfun/dami-korean-kitchen-sushi](https://github.com/livelyfun/dami-korean-kitchen-sushi) — 1 commit · 3 days ago
+- [livelyfun/Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech) — 1 commit · 4 days ago
+- [livelyfun/Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech) — 1 commit · 4 days ago
+- [livelyfun/dami-korean-kitchen-sushi](https://github.com/livelyfun/dami-korean-kitchen-sushi) — 1 commit · 4 days ago
+- [livelyfun/dami-korean-kitchen-sushi](https://github.com/livelyfun/dami-korean-kitchen-sushi) — 1 commit · 4 days ago
+- [livelyfun/dami-korean-kitchen-sushi](https://github.com/livelyfun/dami-korean-kitchen-sushi) — 1 commit · 4 days ago
 
 <div align="center">
-<sub>✦ Generated from public GitHub data · Last sync: 28 Dec 2026, 05:31 (Asia/Kathmandu)</sub>
+<sub>✦ Generated from public GitHub data · Last sync: 29 Dec 2026, 08:41 (Asia/Kathmandu)</sub>
 </div>
 
 <!-- AUTO:END -->
