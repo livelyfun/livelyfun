@@ -100,7 +100,7 @@ My work spans AI automation, desktop software, Android applications, web platfor
 ### 📊 GitHub Snapshot
 
 <p>
-<img src="https://img.shields.io/badge/Repos-24-FFE8D6?style=for-the-badge&labelColor=FFE8D6&color=FFE8D6" alt="Repos" />
+<img src="https://img.shields.io/badge/Repos-18-FFE8D6?style=for-the-badge&labelColor=FFE8D6&color=FFE8D6" alt="Repos" />
 <img src="https://img.shields.io/badge/Stars-9-FFF3E0?style=for-the-badge&labelColor=FFF3E0&color=FFF3E0" alt="Stars" />
 <img src="https://img.shields.io/badge/Forks-0-E8F5E9?style=for-the-badge&labelColor=E8F5E9&color=E8F5E9" alt="Forks" />
 <img src="https://img.shields.io/badge/Followers-56-FCE4EC?style=for-the-badge&labelColor=FCE4EC&color=FCE4EC" alt="Followers" />
@@ -114,60 +114,60 @@ My work spans AI automation, desktop software, Android applications, web platfor
 <tr>
 <td width="50%" valign="top">
 
-### [Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech)
-
-A project built while learning, experimenting, and shipping.
-
-<sub><b>TypeScript</b> · ⭐ 0 · Updated 5 days ago</sub>
-
-</td>
-<td width="50%" valign="top">
-
-### [dami-korean-kitchen-sushi](https://github.com/livelyfun/dami-korean-kitchen-sushi)
-
-A project built while learning, experimenting, and shipping.
-
-<sub><b>TypeScript</b> · ⭐ 0 · Updated 5 days ago</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 ### [Release-Guardian](https://github.com/livelyfun/Release-Guardian)
 
 Self-hosted synthetic monitoring and release verification: HTTP, Playwright, and Lighthouse checks, regress…
 
-<sub><b>Python</b> · ⭐ 1 · Updated 7 days ago</sub>
+<sub><b>Python</b> · ⭐ 1 · Updated today</sub>
 
 </td>
-<td width="50%" valign="top">
-
-### [Serise-Chiya-Udhyog](https://github.com/livelyfun/Serise-Chiya-Udhyog)
-
-A project built while learning, experimenting, and shipping.
-
-<sub><b>Mixed</b> · ⭐ 0 · Updated 15 days ago</sub>
-
-</td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### [mithi](https://github.com/livelyfun/mithi)
 
 practicing git as a begginer
 
-<sub><b>TypeScript</b> · ⭐ 1 · Updated 18 days ago</sub>
+<sub><b>TypeScript</b> · ⭐ 1 · Updated 19 days ago</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [link-downloader](https://github.com/livelyfun/link-downloader)
+
+Cross-platform native Python desktop downloader for media URLs and direct files built with PySide6 (Qt 6), …
+
+<sub><b>Python</b> · ⭐ 1 · Updated 1 month ago</sub>
 
 </td>
 <td width="50%" valign="top">
 
-### [Kids-Berry-Kindergarden](https://github.com/livelyfun/Kids-Berry-Kindergarden)
+### [AI-Reel-Studio](https://github.com/livelyfun/AI-Reel-Studio)
 
-A project built while learning, experimenting, and shipping.
+An end-to-end AI platform to automatically generate, edit, and export viral short-form videos for Instagram…
 
-<sub><b>TypeScript</b> · ⭐ 0 · Updated 1 month ago</sub>
+<sub><b>C</b> · ⭐ 2 · Updated 1 month ago</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Prism-Files-A-Premium-Android-File-Manager](https://github.com/livelyfun/Prism-Files-A-Premium-Android-File-Manager)
+
+Prism Files is a modern Android file manager crafted with a harmonious fusion of Skeuomorphism, Neumorphism…
+
+<sub><b>Kotlin</b> · ⭐ 0 · Updated 1 month ago</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### [kira-calculator](https://github.com/livelyfun/kira-calculator)
+
+A secure, cross-platform desktop calculator built with Python and PySide6, featuring standard, scientific, …
+
+<sub><b>Python</b> · ⭐ 1 · Updated 1 month ago</sub>
 
 </td>
 </tr>
@@ -178,28 +178,27 @@ A project built while learning, experimenting, and shipping.
 ### 💻 Most Used Languages
 
 <p>
-<img src="https://img.shields.io/badge/TypeScript-74.4%25-FFE8D6?style=for-the-badge&labelColor=FFE8D6&color=FFE8D6" alt="TypeScript 74.4%" />
-<img src="https://img.shields.io/badge/Python-21.8%25-E8F5E9?style=for-the-badge&labelColor=E8F5E9&color=E8F5E9" alt="Python 21.8%" />
-<img src="https://img.shields.io/badge/JavaScript-2.0%25-E3F2FD?style=for-the-badge&labelColor=E3F2FD&color=E3F2FD" alt="JavaScript 2.0%" />
-<img src="https://img.shields.io/badge/CSS-1.5%25-FCE4EC?style=for-the-badge&labelColor=FCE4EC&color=FCE4EC" alt="CSS 1.5%" />
-<img src="https://img.shields.io/badge/Shell-0.1%25-FFF3E0?style=for-the-badge&labelColor=FFF3E0&color=FFF3E0" alt="Shell 0.1%" />
-<img src="https://img.shields.io/badge/Makefile-0.1%25-E8EAF6?style=for-the-badge&labelColor=E8EAF6&color=E8EAF6" alt="Makefile 0.1%" />
-<img src="https://img.shields.io/badge/HTML-0.0%25-F3E5F5?style=for-the-badge&labelColor=F3E5F5&color=F3E5F5" alt="HTML 0.0%" />
-<img src="https://img.shields.io/badge/Dockerfile-0.0%25-E0F2F1?style=for-the-badge&labelColor=E0F2F1&color=E0F2F1" alt="Dockerfile 0.0%" />
+<img src="https://img.shields.io/badge/TypeScript-45.9%25-FFE8D6?style=for-the-badge&labelColor=FFE8D6&color=FFE8D6" alt="TypeScript 45.9%" />
+<img src="https://img.shields.io/badge/Python-28.1%25-E8F5E9?style=for-the-badge&labelColor=E8F5E9&color=E8F5E9" alt="Python 28.1%" />
+<img src="https://img.shields.io/badge/C-14.6%25-E3F2FD?style=for-the-badge&labelColor=E3F2FD&color=E3F2FD" alt="C 14.6%" />
+<img src="https://img.shields.io/badge/Kotlin-6.9%25-FCE4EC?style=for-the-badge&labelColor=FCE4EC&color=FCE4EC" alt="Kotlin 6.9%" />
+<img src="https://img.shields.io/badge/JavaScript-3.2%25-FFF3E0?style=for-the-badge&labelColor=FFF3E0&color=FFF3E0" alt="JavaScript 3.2%" />
+<img src="https://img.shields.io/badge/CSS-1.2%25-E8EAF6?style=for-the-badge&labelColor=E8EAF6&color=E8EAF6" alt="CSS 1.2%" />
+<img src="https://img.shields.io/badge/Shell-0.1%25-F3E5F5?style=for-the-badge&labelColor=F3E5F5&color=F3E5F5" alt="Shell 0.1%" />
+<img src="https://img.shields.io/badge/Meson-0.1%25-E0F2F1?style=for-the-badge&labelColor=E0F2F1&color=E0F2F1" alt="Meson 0.1%" />
 </p>
 
 </div>
 
 ### 🔥 Recent Public Activity
 
-- [livelyfun/Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech) — 1 commit · 5 days ago
-- [livelyfun/Nirbhaya-Geotech](https://github.com/livelyfun/Nirbhaya-Geotech) — 1 commit · 5 days ago
-- [livelyfun/dami-korean-kitchen-sushi](https://github.com/livelyfun/dami-korean-kitchen-sushi) — 1 commit · 5 days ago
-- [livelyfun/dami-korean-kitchen-sushi](https://github.com/livelyfun/dami-korean-kitchen-sushi) — 1 commit · 5 days ago
-- [livelyfun/dami-korean-kitchen-sushi](https://github.com/livelyfun/dami-korean-kitchen-sushi) — 1 commit · 5 days ago
+- [livelyfun/livelyfun](https://github.com/livelyfun/livelyfun) — 1 commit · 11 days ago
+- [livelyfun/mithi](https://github.com/livelyfun/mithi) — 1 commit · 19 days ago
+- [livelyfun/livelyfun](https://github.com/livelyfun/livelyfun) — 1 commit · 21 days ago
+- [livelyfun/livelyfun](https://github.com/livelyfun/livelyfun) — 1 commit · 28 days ago
 
 <div align="center">
-<sub>✦ Generated from public GitHub data · Last sync: 30 Dec 2026, 07:03 (Asia/Kathmandu)</sub>
+<sub>✦ Generated from public GitHub data · Last sync: 31 Dec 2026, 06:45 (Asia/Kathmandu)</sub>
 </div>
 
 <!-- AUTO:END -->
