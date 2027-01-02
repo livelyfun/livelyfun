@@ -103,7 +103,7 @@ My work spans AI automation, desktop software, Android applications, web platfor
 <img src="https://img.shields.io/badge/Repos-18-FFE8D6?style=for-the-badge&labelColor=FFE8D6&color=FFE8D6" alt="Repos" />
 <img src="https://img.shields.io/badge/Stars-9-FFF3E0?style=for-the-badge&labelColor=FFF3E0&color=FFF3E0" alt="Stars" />
 <img src="https://img.shields.io/badge/Forks-0-E8F5E9?style=for-the-badge&labelColor=E8F5E9&color=E8F5E9" alt="Forks" />
-<img src="https://img.shields.io/badge/Followers-56-FCE4EC?style=for-the-badge&labelColor=FCE4EC&color=FCE4EC" alt="Followers" />
+<img src="https://img.shields.io/badge/Followers-57-FCE4EC?style=for-the-badge&labelColor=FCE4EC&color=FCE4EC" alt="Followers" />
 </p>
 
 </div>
@@ -118,7 +118,7 @@ My work spans AI automation, desktop software, Android applications, web platfor
 
 practicing git as a begginer
 
-<sub><b>Python</b> · ⭐ 1 · Updated today</sub>
+<sub><b>Python</b> · ⭐ 1 · Updated yesterday</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -127,7 +127,7 @@ practicing git as a begginer
 
 Self-hosted synthetic monitoring and release verification: HTTP, Playwright, and Lighthouse checks, regress…
 
-<sub><b>Python</b> · ⭐ 1 · Updated yesterday</sub>
+<sub><b>Python</b> · ⭐ 1 · Updated 2 days ago</sub>
 
 </td>
 </tr>
@@ -192,13 +192,14 @@ A secure, cross-platform desktop calculator built with Python and PySide6, featu
 
 ### 🔥 Recent Public Activity
 
-- [livelyfun/livelyfun](https://github.com/livelyfun/livelyfun) — 1 commit · 12 days ago
-- [livelyfun/mithi](https://github.com/livelyfun/mithi) — 1 commit · 20 days ago
-- [livelyfun/livelyfun](https://github.com/livelyfun/livelyfun) — 1 commit · 22 days ago
-- [livelyfun/livelyfun](https://github.com/livelyfun/livelyfun) — 1 commit · 29 days ago
+- [livelyfun/mithi](https://github.com/livelyfun/mithi) — 1 commit · yesterday
+- [livelyfun/mithi](https://github.com/livelyfun/mithi) — 1 commit · yesterday
+- [livelyfun/mithi](https://github.com/livelyfun/mithi) — 1 commit · yesterday
+- [livelyfun/livelyfun](https://github.com/livelyfun/livelyfun) — 1 commit · 13 days ago
+- [livelyfun/mithi](https://github.com/livelyfun/mithi) — 1 commit · 21 days ago
 
 <div align="center">
-<sub>✦ Generated from public GitHub data · Last sync: 1 Jan 2027, 07:07 (Asia/Kathmandu)</sub>
+<sub>✦ Generated from public GitHub data · Last sync: 2 Jan 2027, 06:57 (Asia/Kathmandu)</sub>
 </div>
 
 <!-- AUTO:END -->
